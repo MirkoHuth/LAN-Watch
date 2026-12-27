@@ -1,0 +1,18 @@
+# Fertige Programme gehören in die Releases
+/LANWatch*.exe
+quellcode/*.exe
+
+# Lokale Ablage
+/_to_delete/
+/Claude outputs/
+/selbsttest*.txt
+
+# Laufzeitdaten
+*.log
+state.json
+
+# Editor und System
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
