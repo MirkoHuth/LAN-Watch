@@ -2,7 +2,7 @@
 
 **Find every device in your home network, open its web page and check it for security weaknesses.**
 
-[Deutsche Anleitung](LIESMICH.md) · [Build from source](#build-from-source) · [Privacy](#privacy) · Sister apps: [Net Watch](https://github.com/MirkoHuth/Net-Watch), [File Watch](https://github.com/MirkoHuth/File-Watch), [Process Watch](https://github.com/MirkoHuth/Process-Watch)
+[Deutsche Anleitung](LIESMICH.md) · [Build from source](#build-from-source) · [Privacy](#privacy) · Sister apps: [Net Watch](https://github.com/MirkoHuth/Net-Watch), [File Watch](https://github.com/MirkoHuth/File-Watch), [Process Watch](https://github.com/MirkoHuth/Process-Watch), [Defender Watch](https://github.com/MirkoHuth/Defender-Watch)
 
 ![Live view: map of the network with Internet, this PC, router and devices by type](docs/screenshots/live.png)
 
